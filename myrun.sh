@@ -5,8 +5,8 @@
 #    --input_dir_path ${INPUT_DIR_PATH} \
 #    --output_dir_path ${OUTPUT_DIR_PATH} \
 
-INPUT_DIR_PATH="/home/kumada/projects/similarity_search_api/mydata/other_stl_depths_2026_02_09/A220VC-H01"
-OUTPUT_DIR_PATH="/home/kumada/data/depth_image_aligner"
+INPUT_DIR_PATH="/home/kumada/data/depth_generator/dragon_2.5"
+OUTPUT_DIR_PATH="/home/kumada/data/depth_image_aligner/dragon_2.5"
 uv run python -m src.align_images_with_longitude_and_latitude \
     --input_dir_path ${INPUT_DIR_PATH} \
     --output_dir_path ${OUTPUT_DIR_PATH} \
