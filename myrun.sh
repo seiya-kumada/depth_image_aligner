@@ -5,8 +5,9 @@
 #    --input_dir_path ${INPUT_DIR_PATH} \
 #    --output_dir_path ${OUTPUT_DIR_PATH} \
 
-INPUT_DIR_PATH="/home/kumada/data/depth_generator/dragon_2.5"
-OUTPUT_DIR_PATH="/home/kumada/data/depth_image_aligner/dragon_2.5"
+FILENAME="Axle_shaft"
+INPUT_DIR_PATH="/home/kumada/data/depth_generator/${FILENAME}"
+OUTPUT_DIR_PATH="/home/kumada/data/depth_image_aligner/${FILENAME}"
 uv run python -m src.align_images_with_longitude_and_latitude \
     --input_dir_path ${INPUT_DIR_PATH} \
     --output_dir_path ${OUTPUT_DIR_PATH} \
